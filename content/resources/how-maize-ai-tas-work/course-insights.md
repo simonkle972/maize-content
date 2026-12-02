@@ -62,7 +62,7 @@ The fix is usually small: upload a handout, add a slide, or spend five minutes o
 
 - Topic groups, challenge summaries and coverage gaps are identified by an AI model. They are usually right, but read the example questions before acting on a surprising one.
 - Top challenges depends on students naming the assignment, lecture or problem. Questions that don't name one still count toward Top topics.
-- The Analytics tab is included on the Medium Course plan and above. Coverage gap alerts are on every plan.
+- The Analytics tab and coverage gap alerts are included on every plan.
 
 ## A five-minute weekly routine
 
