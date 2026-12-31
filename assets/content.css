@@ -20,6 +20,8 @@
 .mc-body pre { background: #fff; border: 1px solid #eadfce; border-radius: 8px; padding: 1rem; overflow-x: auto; font-size: .9rem; }
 .mc-body table { width: 100%; border-collapse: collapse; margin: 1.25rem 0; font-size: .95rem; }
 .mc-body th, .mc-body td { border-bottom: 1px solid #eadfce; padding: .5rem .6rem; text-align: left; vertical-align: top; }
+.mc-table { overflow-x: auto; }
+.mc-table-wide table { min-width: 680px; }
 .mc-cta { margin-top: 3rem; padding: 1.75rem; border-radius: 14px; background: var(--maize-charcoal, #2B1F1A); color: #fff; }
 .mc-cta h2 { font-size: 1.35rem; margin: 0 0 .5rem; color: #fff; }
 .mc-cta p { margin: 0 0 1.1rem; color: var(--maize-cream, #F7EBD8); }
